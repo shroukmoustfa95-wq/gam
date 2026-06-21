@@ -1,0 +1,106 @@
+.ltr {
+  @import "../node_modules/bootstrap/scss/bootstrap";
+}
+:root {
+  --bs-my-custom-color: rgb(203, 254, 28);
+}.bg-custom {
+  background-color: var(--bs-my-custom-color);
+}
+.text-custom {
+  
+  color: var(--bs-my-custom-color);
+}
+
+
+.hero{
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.6),
+                    rgba(0,0,0,.6)),
+    url("../images/hero-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+
+.card img{
+  box-shadow: 0 0 25px rgb(203, 254, 28);
+  transition: .3s;
+}
+
+.card img:hover{
+  transform: translateY(-10px);
+}
+
+.btn-outline-warning{
+  box-shadow: 0 0 20px rgb(203, 254, 28);
+}
+body{
+    background:#0b0f18;
+}
+
+.game-card{
+    background:#1a1d25;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    min-height:280px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:25px;
+
+    color:#fff;
+
+    transition:.4s;
+}
+
+.game-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgb(203, 254, 28);
+    
+}
+
+.icon-box{
+    width:70px;
+    height:70px;
+
+    background:#3b4f6e;
+    border-radius:15px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.icon-box i{
+    font-size:28px;
+    color:rgb(203, 254, 28);
+}
+
+.game-card h4{
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.active-card{
+    background:rgb(203, 254, 28);
+    box-shadow:
+      0 0 20px rgb(203, 254, 28),
+      0 0 40px rgb(203, 254, 28);
+}
+
+.active-card img{
+    width:80%;
+    transition:.5s;
+}
+
+.active-card:hover img{
+    transform:scale(1.1) rotate(5deg);
+}
